@@ -1,0 +1,4 @@
+venv/
+forensics_output/
+__pycache__/
+*.pyc
